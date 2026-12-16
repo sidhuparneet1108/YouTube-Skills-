@@ -4,7 +4,10 @@ Renders one frame per subtitle chunk (graphics + captions), then joins them
 with ffmpeg. Output: chancenkarte.mp4 (1920x1080, silent track to record a
 voiceover on) and chancenkarte.srt (the same timing, as captions).
 
-    python3 make_video.py [out_dir]
+    python3 make_video.py [out_dir]                       silent, for your own voiceover
+    python3 make_video.py out --voice af_heart --models M  with an AI voiceover (Kokoro TTS,
+        pip install kokoro-onnx soundfile; model files from
+        github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0)
 """
 import os
 import re
@@ -398,20 +401,76 @@ def stamp(t):
     return f'{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}'
 
 
+# ---------------------------------------------------------------- voiceover (optional)
+
+# German words an English voice would mangle, given as phonemes instead.
+GERMAN = {
+    'Chancenkarte': 'ʃˈɑːnsənkˌɑːɹtə',
+    'Sperrkonto': 'ʃpˈɛɹkˌɔntoː',
+    'Verpflichtungserklärung': 'fɛɹpflˈɪçtʊŋsɛɹklˌɛːɹʊŋ',
+    'anabin': 'ˈɑːnɑbiːn',
+}
+
+
+class Voice:
+    """Kokoro TTS (https://github.com/thewh1teagle/kokoro-onnx), run locally."""
+
+    def __init__(self, voice, models, speed):
+        from kokoro_onnx import Kokoro
+        self.k = Kokoro(os.path.join(models, 'kokoro-v1.0.onnx'), os.path.join(models, 'voices-v1.0.bin'))
+        self.voice, self.speed = voice, speed
+
+    def phonemes(self, text):
+        parts = re.split('(' + '|'.join(GERMAN) + ')', text)
+        out = []
+        for part in parts:
+            if part in GERMAN:
+                out.append(GERMAN[part])
+            elif part.strip():
+                out.append(self.k.tokenizer.phonemize(part, 'en-us'))
+        return ' '.join(o.strip() for o in out)
+
+    def say(self, text):
+        audio, sr = self.k.create(self.phonemes(text), voice=self.voice, speed=self.speed,
+                                  lang='en-us', is_phonemes=True)
+        return audio, sr
+
+
 def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else '.'
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument('out', nargs='?', default='.')
+    ap.add_argument('--voice', help='Kokoro voice, e.g. af_heart or am_michael (omit for a silent video)')
+    ap.add_argument('--models', default='.', help='folder with kokoro-v1.0.onnx and voices-v1.0.bin')
+    ap.add_argument('--speed', type=float, default=1.0)
+    args = ap.parse_args()
+    out = args.out
     frames = os.path.join(out, 'frames')
     os.makedirs(frames, exist_ok=True)
-    concat, srt, chapters = [], [], []
+    voice = Voice(args.voice, args.models, args.speed) if args.voice else None
+    STEP_GAP, SAMPLE_RATE = 0.35, 24000
+    concat, srt, chapters, track = [], [], [], []
     t, n = 0.0, 0
     for name, kind, steps in SECTIONS:
         chapters.append((t, name))
         for si, (spoken, state) in enumerate(steps):
             pieces = chunks(spoken)
-            for pi, piece in enumerate(pieces):
-                dur = max(MIN_CHUNK, len(piece.split()) / WPS)
-                if si == len(steps) - 1 and pi == len(pieces) - 1:
-                    dur += SECTION_PAUSE
+            last_step = si == len(steps) - 1
+            if voice:
+                import numpy as np
+                audio, sr = voice.say(spoken)
+                assert sr == SAMPLE_RATE, sr
+                gap = STEP_GAP + (SECTION_PAUSE if last_step else 0)
+                track.append(audio)
+                track.append(np.zeros(int(gap * sr), dtype=audio.dtype))
+                step_len = len(audio) / sr + gap
+                words = [len(pc.split()) for pc in pieces]
+                durs = [step_len * w / sum(words) for w in words]
+            else:
+                durs = [max(MIN_CHUNK, len(pc.split()) / WPS) for pc in pieces]
+                if last_step:
+                    durs[-1] += SECTION_PAUSE
+            for piece, dur in zip(pieces, durs):
                 img, d = base(name)
                 VISUALS[kind](d, state)
                 caption(d, piece)
@@ -426,10 +485,20 @@ def main():
     open(lst, 'w').write('\n'.join(concat) + '\n')
     open(os.path.join(out, 'chancenkarte.srt'), 'w').write('\n'.join(srt))
     mp4 = os.path.join(out, 'chancenkarte.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst,
-                    '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
+    if voice:
+        import numpy as np
+        import soundfile as sf
+        wav = os.path.join(out, 'voiceover.wav')
+        sf.write(wav, np.concatenate(track), SAMPLE_RATE)
+        audio_in = ['-i', wav]
+        audio_filter = ['-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000']
+    else:
+        audio_in = ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo']
+        audio_filter = []
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, *audio_in,
                     '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
-                    '-c:a', 'aac', '-shortest', '-movflags', '+faststart', mp4], check=True)
+                    *audio_filter, '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', mp4],
+                   check=True)
     print(f'{n} frames, {t:.1f} s -> {mp4}')
     print('Chapters:')
     for ct, name in chapters:

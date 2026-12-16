@@ -6,7 +6,7 @@
 | `titles.txt` | Ten checked titles (ranking below) |
 | `description.txt` | Description, chapters and hashtags, ready to paste (re-time the chapters after editing) |
 | `tags.txt` | Tags, ready to paste |
-| `chancenkarte.mp4` / `.srt` | The visual video (6:12, silent, for your voiceover) and its captions |
+| `chancenkarte.mp4` / `.srt` | The finished video (5:29, with AI voiceover) and its captions |
 | `make_video.py` | Builds the visual video (graphics + captions, silent) and the .srt captions: `python3 make_video.py out/` |
 
 ## 1. Before recording: fact check (must do)
@@ -32,20 +32,26 @@ No faces needed. Use big text, four words at most.
 
 Once the video is edited, run `/yt-thumb` on the video file to make them from real frames at 1280x720.
 
-## 4. The visual video
-`make_video.py` builds a 6:12, 1920x1080 video with every graphic from the
-script (key facts, the two routes, the points table, the example, the
-checklist, mistakes and summary) and captions timed at about 145 words a
-minute. It has a silent audio track: record your voiceover on top of it.
+## 4. The video
+`chancenkarte.mp4` is ready to upload: 5:29, 1920x1080, every graphic from
+the script, burned-in captions, and an English AI voiceover (Kokoro TTS,
+voice `af_heart`, slowed to 0.92 so non-native speakers can follow).
+German words (Chancenkarte, Sperrkonto, Verpflichtungserklärung, anabin)
+are given German pronunciations.
 
-To finish it (CapCut, iMovie or LumaFusion on iPad all work):
-1. Play the video and read the captions aloud, or read `script.md`, recording your voice.
-2. Drop the video and your voice recording into the editor and line them up.
-   Stretch or trim graphics where your pace differs from the captions.
-3. Optional: add the screen recordings and B-roll from the list below over the graphics.
-4. Keep the burned-in captions, or export without them by rebuilding and
-   uploading `chancenkarte.srt` as captions instead.
-5. Update the chapter times in the description if your final edit runs longer or shorter.
+Rebuild it after any change to the script text in `make_video.py`:
+
+```bash
+pip install kokoro-onnx soundfile
+# model files: https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+python3 make_video.py out --voice af_heart --speed 0.92 --models <folder with the model files>
+python3 make_video.py out            # silent version, to record your own voice on top
+```
+
+Other voices: `am_michael`, `am_adam` (US male), `bf_emma` (UK female),
+`bm_george` (UK male) and more. Your own recorded voice is still the best
+option in the long run: viewers trust it more, and YouTube may refuse to
+monetize channels that look mass-produced with AI.
 
 ## 5. What to record (faceless, optional extra footage)
 - **Screen recordings:** the make-it-in-germany.com Opportunity Card page, the points table, the embassy checklist PDF, and the anabin site.
@@ -62,7 +68,8 @@ Cut them with `/yt-shorts` once the video is done:
 
 ## 7. Upload checklist
 - [ ] Fact check done against the official pages; script, video and description match
-- [ ] Chapters re-timed to the edited video
+- [ ] Watch the whole video once: pronunciation, captions, graphics
+- [ ] Chapters re-timed if you edited the video
 - [ ] Title 1 set, titles 2 and 3 added in Test & compare where Studio offers it
 - [ ] Three thumbnails in Test & compare
 - [ ] Audience: **not** made for kids
