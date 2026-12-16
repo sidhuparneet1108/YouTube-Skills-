@@ -6,18 +6,22 @@
 | `titles.txt` | Ten checked titles (ranking below) |
 | `description.txt` | Description, chapters and hashtags, ready to paste (re-time the chapters after editing) |
 | `tags.txt` | Tags, ready to paste |
-| `chancenkarte.mp4` / `.srt` | The finished video (5:29, with AI voiceover) and its captions |
-| `make_video.py` | Builds the visual video (graphics + captions, silent) and the .srt captions: `python3 make_video.py out/` |
+| `chancenkarte.mp4` / `.srt` | The finished animated video (5:45, AI voiceover, music) and its captions |
+| `pinned-comment.txt` | Comment to post and pin right after publishing |
+| `facts.md` | Every claim in the video with its official source |
+| `CREDITS.md` | Where every element comes from, and its license: your proof if a claim ever appears |
+| `animate.py` | Builds the animated video: `python3 animate.py out --models <kokoro model folder>` |
+| `make_video.py` | The script text, graphics and voice that `animate.py` uses; on its own it builds a simple silent version |
 
-## 1. Before recording: fact check (must do)
-Open both official pages and confirm every line marked [CHECK] in `script.md`,
-plus the points table:
+## 1. Before publishing: fact check (must do)
+`facts.md` lists every claim and its official source. Open these two pages
+and compare them with the points table once more:
 - https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search
 - https://india.diplo.de/resource/blob/2659808/3fbe57502564adba176c78a46a9633fd/chancenkarte-opportunity-card-data.pdf
 
 The video doesn't state the monthly blocked-account amount or the visa fee:
 it sends viewers to the official sites, so nothing goes out of date. If a
-rule in the points table has changed, edit `make_video.py` and rebuild.
+rule has changed, edit `make_video.py` (SECTIONS / POINTS) and rebuild with `animate.py`.
 
 ## 2. Titles: top three for Test & compare
 1. **Germany Without a Job Offer? Chancenkarte Explained Simply**: matches the opening, answers the biggest question
@@ -33,25 +37,30 @@ No faces needed. Use big text, four words at most.
 Once the video is edited, run `/yt-thumb` on the video file to make them from real frames at 1280x720.
 
 ## 4. The video
-`chancenkarte.mp4` is ready to upload: 5:29, 1920x1080, every graphic from
-the script, burned-in captions, and an English AI voiceover (Kokoro TTS,
-voice `af_heart`, slowed to 0.92 so non-native speakers can follow).
-German words (Chancenkarte, Sperrkonto, Verpflichtungserklärung, anabin)
-are given German pronunciations.
+`chancenkarte.mp4`: 5:45, 1920x1080, 30 fps, ready to upload.
+- **Motion:** sections slide in, list items and cards animate in, the
+  highlight bar moves down the points table, the example total counts up
+  (and down for A1), ticks draw themselves, and the background drifts slowly.
+- **Captions:** burned in, lighting up word by word as they're spoken.
+- **Extras:** a progress bar with chapter marks, and on-screen sources with
+  "checked Dec 2026".
+- **End card:** 10 seconds with space for YouTube end-screen elements and the disclaimers.
+- **Sound:** AI voiceover (Kokoro, `af_heart`, speed 0.92) with German
+  pronunciation of German terms. Generated background music sits about 20 dB
+  under the voice and ducks while it talks, with a soft whoosh at each new
+  section. Overall loudness is -15 LUFS, YouTube's normal level.
 
-Rebuild it after any change to the script text in `make_video.py`:
+Rebuild after any change:
 
 ```bash
 pip install kokoro-onnx soundfile
 # model files: https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
-python3 make_video.py out --voice af_heart --speed 0.92 --models <folder with the model files>
-python3 make_video.py out            # silent version, to record your own voice on top
+python3 animate.py out --voice af_heart --speed 0.92 --models <folder with the model files>
+python3 animate.py out --preview 20 --models <...>   # first 20 seconds only, to check quickly
 ```
 
 Other voices: `am_michael`, `am_adam` (US male), `bf_emma` (UK female),
-`bm_george` (UK male) and more. Your own recorded voice is still the best
-option in the long run: viewers trust it more, and YouTube may refuse to
-monetize channels that look mass-produced with AI.
+`bm_george` (UK male).
 
 ## 5. What to record (faceless, optional extra footage)
 - **Screen recordings:** the make-it-in-germany.com Opportunity Card page, the points table, the embassy checklist PDF, and the anabin site.
@@ -66,11 +75,35 @@ Cut them with `/yt-shorts` once the video is done:
 4. "4 mistakes that slow down your Chancenkarte"
 5. "Never trust an agent who guarantees you a visa"
 
-## 7. Upload checklist
-- [ ] Fact check done against the official pages; script, video and description match
-- [ ] Watch the whole video once: pronunciation, captions, graphics
-- [ ] Chapters re-timed if you edited the video
-- [ ] Title 1 set, titles 2 and 3 added in Test & compare where Studio offers it
-- [ ] Three thumbnails in Test & compare
-- [ ] Audience: **not** made for kids
-- [ ] Set to Private first, check everything, then publish
+## 7. Upload settings (YouTube Studio)
+| Setting | Choose | Why |
+|---|---|---|
+| Visibility | **Private** first, then Public after a full watch | Catch mistakes before anyone sees them |
+| Audience | **No, it's not made for kids** | Kids' settings switch off comments and most ads |
+| Altered or synthetic content | **Yes** | The voice is AI. Disclosure is often not required for narration, but saying yes is the safe choice and only adds a small label |
+| Paid promotion | No | No sponsor in this video |
+| Category | Education | |
+| Video language / caption language | English | |
+| Subtitles | Upload `chancenkarte.srt` as English captions | Helps search and accessibility (captions are also burned in) |
+| Comments | On, with "Hold potentially inappropriate comments for review" | Keeps scam and agent spam out of your comments |
+| License | Standard YouTube License | |
+| End screen | Add "Best for viewer" video + Subscribe in the last 10 seconds | The end card leaves space for them |
+
+## 8. After publishing
+- Post `pinned-comment.txt` and pin it.
+- Delete comments from "agents" offering guaranteed visas or asking people to message them. They are often scams, and your channel shouldn't send viewers to them.
+- Answer general questions in comments, but don't give paid or one-to-one visa advice: in Germany that can count as a regulated legal service.
+- If the rules change, update the description right away and pin a correction comment, then make an updated video.
+
+## 9. Channel-level protection (once it earns money)
+- Add an Impressum (name plus an address where you can be reached; a paid address service keeps your home private) in the channel's About section or on a linked page.
+- Register a Gewerbe and tell the Finanzamt when income starts.
+- Label affiliate links ("Affiliate link / Werbung").
+
+## 10. Upload checklist
+- [ ] Facts compared with the official pages (`facts.md`)
+- [ ] Watched the whole video once: pronunciation, captions, graphics, sound
+- [ ] Title 1 set, titles 2 and 3 in Test & compare where Studio offers it
+- [ ] Thumbnails in Test & compare
+- [ ] Settings from section 7
+- [ ] Published, `pinned-comment.txt` posted and pinned

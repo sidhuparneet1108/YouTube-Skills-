@@ -1,431 +1,427 @@
 1
-00:00:00,000 --> 00:00:02,889
+00:00:00,250 --> 00:00:02,939
 Move to Germany without a job offer.
 
 2
-00:00:02,889 --> 00:00:05,521
+00:00:03,139 --> 00:00:05,571
 Spend up to a year there looking for work.
 
 3
-00:00:05,521 --> 00:00:08,922
+00:00:05,771 --> 00:00:08,972
 And work part-time while you search to cover your costs.
 
 4
-00:00:08,922 --> 00:00:15,504
+00:00:09,172 --> 00:00:14,954
 All of that is possible with one card: the Chancenkarte, Germany's Opportunity Card.
 
 5
-00:00:15,504 --> 00:00:20,025
+00:00:16,254 --> 00:00:21,062
 In this video: what the Chancenkarte is, who can apply, how the points work,
 
 6
-00:00:20,025 --> 00:00:23,577
+00:00:20,912 --> 00:00:24,127
 how much money you need to show, and how to apply.
 
 7
-00:00:23,577 --> 00:00:27,041
+00:00:24,327 --> 00:00:27,591
 At the end, the mistakes that slow applications down.
 
 8
-00:00:27,041 --> 00:00:30,229
+00:00:27,791 --> 00:00:30,779
 One thing first: this is general information.
 
 9
-00:00:30,229 --> 00:00:34,578
+00:00:30,979 --> 00:00:34,851
 The rules change, so the official links are in the description.
 
 10
-00:00:34,578 --> 00:00:36,555
+00:00:34,701 --> 00:00:36,505
 Check them before you apply.
 
 11
-00:00:36,555 --> 00:00:39,614
+00:00:37,805 --> 00:00:40,664
 The Chancenkarte is a job-search visa.
 
 12
-00:00:39,614 --> 00:00:43,521
+00:00:40,864 --> 00:00:44,390
 It lets you go to Germany without a job offer and look for work
 
 13
-00:00:43,521 --> 00:00:44,359
+00:00:44,240 --> 00:00:45,409
 while you're there.
 
 14
-00:00:44,359 --> 00:00:46,458
+00:00:45,609 --> 00:00:47,508
 It's issued for up to one year.
 
 15
-00:00:46,458 --> 00:00:50,053
+00:00:47,708 --> 00:00:51,650
 And the best part: during that time you can work part-time,
 
 16
-00:00:50,053 --> 00:00:52,013
+00:00:51,500 --> 00:00:53,063
 up to 20 hours a week.
 
 17
-00:00:52,013 --> 00:00:54,634
+00:00:53,263 --> 00:00:55,775
 You can also do trial work at a company,
 
 18
-00:00:54,634 --> 00:00:56,673
+00:00:55,625 --> 00:00:57,723
 for up to two weeks per employer.
 
 19
-00:00:56,673 --> 00:01:01,836
+00:00:57,923 --> 00:01:02,345
 The trial has to be aimed at a job that matches your qualification,
 
 20
-00:01:01,836 --> 00:01:03,425
+00:01:02,195 --> 00:01:03,875
 or at an apprenticeship.
 
 21
-00:01:03,425 --> 00:01:05,930
+00:01:05,175 --> 00:01:07,480
 There are two routes to the Chancenkarte.
 
 22
-00:01:05,930 --> 00:01:11,545
+00:01:07,680 --> 00:01:13,673
 Route 1: if your degree or vocational qualification is fully recognized in Germany,
 
 23
-00:01:11,545 --> 00:01:14,136
+00:01:13,523 --> 00:01:15,785
 you count as a skilled worker.
 
 24
-00:01:14,136 --> 00:01:15,432
+00:01:15,635 --> 00:01:16,982
 No points needed.
 
 25
-00:01:15,432 --> 00:01:18,140
+00:01:17,182 --> 00:01:19,636
 Route 2 is the one most people take.
 
 26
-00:01:18,140 --> 00:01:19,494
+00:01:19,486 --> 00:01:21,044
 You need three things.
 
 27
-00:01:19,494 --> 00:01:24,095
+00:01:21,244 --> 00:01:25,907
 First: a university degree, or at least two years of vocational training,
 
 28
-00:01:24,095 --> 00:01:28,313
+00:01:25,757 --> 00:01:29,863
 recognized by the government in the country where you earned it.
 
 29
-00:01:28,313 --> 00:01:29,220
+00:01:30,063 --> 00:01:31,506
 Second: language.
 
 30
-00:01:29,220 --> 00:01:32,845
+00:01:31,356 --> 00:01:34,395
 Either German at A1, or English at B2.
 
 31
-00:01:32,845 --> 00:01:36,269
+00:01:34,595 --> 00:01:37,219
 Third: at least six points on the points table.
 
 32
-00:01:36,269 --> 00:01:38,826
+00:01:38,519 --> 00:01:41,357
 Now the most important part: the points.
 
 33
-00:01:38,826 --> 00:01:40,651
+00:01:41,207 --> 00:01:42,701
 Let's go row by row.
 
 34
-00:01:40,651 --> 00:01:45,183
+00:01:42,901 --> 00:01:47,563
 If your qualification is partially recognized in Germany: four points.
 
 35
-00:01:45,183 --> 00:01:46,996
+00:01:47,413 --> 00:01:49,046
 That's the biggest one.
 
 36
-00:01:46,996 --> 00:01:51,442
+00:01:49,246 --> 00:01:53,492
 Work experience: five years in the last seven gets you three points.
 
 37
-00:01:51,442 --> 00:01:54,075
+00:01:53,692 --> 00:01:56,125
 Two years in the last five gets you two.
 
 38
-00:01:54,075 --> 00:01:58,926
+00:01:56,325 --> 00:02:00,976
 German: A2 is one point, B1 is two, B2 or higher is three.
 
 39
-00:01:58,926 --> 00:02:01,836
+00:02:01,176 --> 00:02:03,886
 English at C1 or higher: one point.
 
 40
-00:02:01,836 --> 00:02:04,507
+00:02:04,086 --> 00:02:06,688
 Age: under 35 is two points.
 
 41
-00:02:04,507 --> 00:02:07,178
+00:02:06,538 --> 00:02:09,228
 Between 35 and 40, one point.
 
 42
-00:02:07,178 --> 00:02:11,664
-If you've lived in Germany legally for at least six months in the last
+00:02:09,428 --> 00:02:13,722
+If you've lived in Germany legally for at least six months in a row
 
 43
-00:02:11,664 --> 00:02:14,227
-five years, not as a tourist: one point.
+00:02:13,572 --> 00:02:16,938
+in the last five years, not as a tourist: one point.
 
 44
-00:02:14,227 --> 00:02:18,203
-If your profession is on Germany's shortage list: one point.
+00:02:17,138 --> 00:02:21,235
+If your qualification is in a shortage occupation: one point.
 
 45
-00:02:18,203 --> 00:02:23,409
-And if your partner also qualifies for the card and you apply together:
+00:02:21,435 --> 00:02:25,873
+And if your partner also meets the requirements for the card: one point.
 
 46
-00:02:23,409 --> 00:02:24,209
-one point.
-
-47
-00:02:24,209 --> 00:02:25,929
+00:02:27,173 --> 00:02:28,962
 Let's take an example.
 
-48
-00:02:25,929 --> 00:02:30,227
+47
+00:02:28,812 --> 00:02:33,357
 A software engineer with a bachelor's degree, 29 years old,
 
-49
-00:02:30,227 --> 00:02:34,095
+48
+00:02:33,207 --> 00:02:36,859
 three years of IT experience, and German at B1.
 
-50
-00:02:34,095 --> 00:02:36,429
+49
+00:02:37,059 --> 00:02:39,193
 Under 35: two points.
 
-51
-00:02:36,429 --> 00:02:40,193
+50
+00:02:39,393 --> 00:02:42,956
 Three years of experience in the last five: two points.
 
-52
-00:02:40,193 --> 00:02:42,294
+51
+00:02:43,156 --> 00:02:45,049
 German B1: two points.
 
-53
-00:02:42,294 --> 00:02:43,345
+52
+00:02:44,899 --> 00:02:45,921
 That's six.
 
-54
-00:02:43,345 --> 00:02:43,871
+53
+00:02:45,771 --> 00:02:46,634
 Eligible.
 
-55
-00:02:43,871 --> 00:02:47,483
+54
+00:02:46,834 --> 00:02:50,146
 Now take the same person with only A1 German.
 
-56
-00:02:47,483 --> 00:02:48,687
+55
+00:02:49,996 --> 00:02:51,480
 That's four points.
 
-57
-00:02:48,687 --> 00:02:49,490
+56
+00:02:51,330 --> 00:02:52,253
 Not enough.
 
-58
-00:02:49,490 --> 00:02:53,203
+57
+00:02:52,453 --> 00:02:55,568
 So learning German isn't just about the language.
 
-59
-00:02:53,203 --> 00:02:54,131
+58
+00:02:55,418 --> 00:02:56,294
 It's points.
 
-60
-00:02:54,131 --> 00:02:54,725
+59
+00:02:57,594 --> 00:02:58,465
 Next, money.
 
-61
-00:02:54,725 --> 00:02:58,882
+60
+00:02:58,315 --> 00:03:02,131
 You have to show that you can cover a year of living costs in
 
-62
-00:02:58,882 --> 00:03:00,070
+61
+00:03:01,981 --> 00:03:03,333
 Germany on your own.
 
-63
-00:03:00,070 --> 00:03:04,431
+62
+00:03:03,533 --> 00:03:07,694
 The most common way is a blocked account, in German a Sperrkonto.
 
-64
-00:03:04,431 --> 00:03:07,192
+63
+00:03:07,894 --> 00:03:10,722
 You deposit the full year's amount up front,
 
-65
-00:03:07,192 --> 00:03:10,989
+64
+00:03:10,572 --> 00:03:14,252
 and in Germany you can withdraw a fixed amount each month.
 
-66
-00:03:10,989 --> 00:03:13,503
+65
+00:03:14,452 --> 00:03:17,202
 That monthly amount can change every year,
 
-67
-00:03:13,503 --> 00:03:16,736
+66
+00:03:17,052 --> 00:03:20,235
 so check the current figure on the official site.
 
-68
-00:03:16,736 --> 00:03:18,891
+67
+00:03:20,085 --> 00:03:22,154
 The link is in the description.
 
-69
-00:03:18,891 --> 00:03:23,027
+68
+00:03:22,354 --> 00:03:26,057
 Besides a blocked account, there are two other options:
 
-70
-00:03:23,027 --> 00:03:28,542
+69
+00:03:25,907 --> 00:03:31,805
 someone in Germany signs a Verpflichtungserklärung, a formal sponsorship letter, for you.
 
-71
-00:03:28,542 --> 00:03:33,631
+70
+00:03:32,005 --> 00:03:36,294
 Or you show a contract for a part-time job you've already lined up.
 
-72
-00:03:33,631 --> 00:03:38,017
+71
+00:03:37,594 --> 00:03:42,237
 The German embassy's official checklist has the full list of documents.
 
-73
-00:03:38,017 --> 00:03:39,613
+72
+00:03:42,087 --> 00:03:43,376
 The main ones are:
 
-74
-00:03:39,613 --> 00:03:40,504
+73
+00:03:43,576 --> 00:03:44,501
 Your passport.
 
-75
-00:03:40,504 --> 00:03:42,288
+74
+00:03:44,351 --> 00:03:46,051
 Your degree and transcripts.
 
-76
-00:03:42,288 --> 00:03:46,819
+75
+00:03:46,251 --> 00:03:50,583
 If you're claiming points for partial recognition, the recognition document.
 
-77
-00:03:46,819 --> 00:03:48,757
+76
+00:03:50,783 --> 00:03:52,597
 Your language certificate.
 
-78
-00:03:48,757 --> 00:03:50,049
+77
+00:03:52,447 --> 00:03:53,813
 Experience letters.
 
-79
-00:03:50,049 --> 00:03:51,309
+78
+00:03:54,013 --> 00:03:55,188
 Proof of funds.
 
-80
-00:03:51,309 --> 00:03:52,148
+79
+00:03:55,038 --> 00:03:55,735
 Your CV.
 
-81
-00:03:52,148 --> 00:03:53,407
+80
+00:03:55,585 --> 00:03:57,171
 And health insurance.
 
-82
-00:03:53,407 --> 00:03:56,540
+81
+00:03:57,371 --> 00:04:00,681
 The checklist says exactly what each document needs.
 
-83
-00:03:56,540 --> 00:03:59,673
+82
+00:04:00,531 --> 00:04:03,173
 Put your file together in the same order,
 
-84
-00:03:59,673 --> 00:04:02,805
+83
+00:04:03,023 --> 00:04:05,969
 and your appointment goes a lot more smoothly.
 
-85
-00:04:02,805 --> 00:04:08,041
+84
+00:04:07,269 --> 00:04:12,304
 You apply through the German embassy or consulate responsible for where you live.
 
-86
-00:04:08,041 --> 00:04:11,269
+85
+00:04:12,504 --> 00:04:15,844
 Open the Opportunity Card section of their website.
 
-87
-00:04:11,269 --> 00:04:15,708
+86
+00:04:15,694 --> 00:04:19,971
 It explains the online application and how to book an appointment.
 
-88
-00:04:15,708 --> 00:04:18,597
+87
+00:04:20,171 --> 00:04:22,860
 Check the fee and the waiting times there too.
 
-89
-00:04:18,597 --> 00:04:23,259
+88
+00:04:23,060 --> 00:04:26,922
 Appointments can take a while, so get your documents ready early.
 
-90
-00:04:23,259 --> 00:04:25,934
+89
+00:04:28,222 --> 00:04:30,697
 Now the mistakes people make most often.
 
-91
-00:04:25,934 --> 00:04:28,171
+90
+00:04:30,897 --> 00:04:33,348
 One: counting points without proof.
 
-92
-00:04:28,171 --> 00:04:30,407
+91
+00:04:33,198 --> 00:04:35,253
 Every point needs a document.
 
-93
-00:04:30,407 --> 00:04:34,433
+92
+00:04:35,103 --> 00:04:39,197
 If you claim experience points, you need experience letters.
 
-94
-00:04:34,433 --> 00:04:37,945
+93
+00:04:39,397 --> 00:04:43,290
 Two: assuming your degree is recognized without checking.
 
-95
-00:04:37,945 --> 00:04:42,335
+94
+00:04:43,140 --> 00:04:47,099
 Look up your university and degree in the anabin database.
 
-96
-00:04:42,335 --> 00:04:46,397
+95
+00:04:47,299 --> 00:04:50,922
 Three: bringing only the minimum amount of money.
 
-97
-00:04:46,397 --> 00:04:51,475
+96
+00:04:50,772 --> 00:04:56,238
 Your first month in Germany is expensive: deposit, furniture, registration.
 
-98
-00:04:51,475 --> 00:04:53,364
+97
+00:04:56,438 --> 00:04:58,593
 Four: trusting agents blindly.
 
-99
-00:04:53,364 --> 00:04:55,726
+98
+00:04:58,443 --> 00:05:00,665
 The official checklist is free.
 
-100
-00:04:55,726 --> 00:04:59,977
+99
+00:05:00,515 --> 00:05:04,140
 If anyone guarantees you a visa, something is wrong.
 
-101
-00:04:59,977 --> 00:05:04,333
+100
+00:05:05,440 --> 00:05:09,599
 So, in short: up to a year in Germany without a job offer,
 
-102
-00:05:04,333 --> 00:05:08,689
+101
+00:05:09,449 --> 00:05:13,953
 looking for work, with up to 20 hours a week of part-time work.
 
-103
-00:05:08,689 --> 00:05:12,730
+102
+00:05:14,153 --> 00:05:17,993
 You need six points, the language requirement, and proof of funds.
 
-104
-00:05:12,730 --> 00:05:17,563
+103
+00:05:18,193 --> 00:05:22,226
 Your next step today: open the points table and count your points.
 
-105
-00:05:17,563 --> 00:05:19,443
+104
+00:05:23,526 --> 00:05:25,238
 How many points do you have?
 
-106
-00:05:19,443 --> 00:05:22,265
+105
+00:05:25,088 --> 00:05:28,028
 Tell me in the comments, along with any questions.
 
-107
-00:05:22,265 --> 00:05:26,199
+106
+00:05:28,228 --> 00:05:31,795
 In the next video: the blocked account, step by step.
 
-108
-00:05:26,199 --> 00:05:28,953
+107
+00:05:31,645 --> 00:05:34,117
 Which provider, and how to open one.

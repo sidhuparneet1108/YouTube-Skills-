@@ -47,9 +47,9 @@ POINTS = [
     ('German A2 / B1 / B2+', '1 / 2 / 3'),
     ('English C1 or higher', '1'),
     ('Age under 35  /  35 to 40', '2 / 1'),
-    ('6+ months legal stay in Germany (last 5 years)', '1'),
-    ('Shortage occupation', '1'),
-    ('Partner also eligible, applying together', '1'),
+    ('6+ months in a row legally in Germany (last 5 yrs)', '1'),
+    ('Qualification in a shortage occupation', '1'),
+    ('Partner also meets the requirements', '1'),
 ]
 
 SECTIONS = [
@@ -98,10 +98,10 @@ SECTIONS = [
         ('German: A2 is one point, B1 is two, B2 or higher is three.', 3),
         ('English at C1 or higher: one point.', 4),
         ('Age: under 35 is two points. Between 35 and 40, one point.', 5),
-        ("If you've lived in Germany legally for at least six months in the last five years, "
+        ("If you've lived in Germany legally for at least six months in a row in the last five years, "
          'not as a tourist: one point.', 6),
-        ("If your profession is on Germany's shortage list: one point.", 7),
-        ('And if your partner also qualifies for the card and you apply together: one point.', 8),
+        ('If your qualification is in a shortage occupation: one point.', 7),
+        ('And if your partner also meets the requirements for the card: one point.', 8),
     ]),
     ("Example: let's count", 'calc', [
         ("Let's take an example. A software engineer with a bachelor's degree, 29 years old, "
