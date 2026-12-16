@@ -1,9 +1,9 @@
 # My channel
 
 - Channel name: [your channel name]
-- Niche, in one line: Germany guide for Indians: visas, jobs, studies and daily life, explained step by step in Hindi.
-- Who watches (age, what they want from me): Indians aged 20-35 who want to study, work or do an Ausbildung in Germany, plus Indians who just arrived. They want clear, correct, step-by-step help with German rules and forms, in their own language.
-- Language: Hinglish voiceover (Hindi with English terms), English + Hindi titles, German words explained on screen.
+- Niche, in one line: Moving to and living in Germany: visas, jobs, studies and daily life, explained step by step in English.
+- Who watches (age, what they want from me): People aged 20-35 from India and other non-EU countries who want to study, work or do an Ausbildung in Germany, plus newcomers who just arrived. They want clear, correct, step-by-step help with German rules and forms.
+- Language: English only: voiceover, titles, descriptions and on-screen text. German terms are said once and explained in English.
 - Format: faceless. Screen recordings, hands filling in forms, B-roll of German streets and shops (no recognizable people), own voice.
 - Usual video length: 8-12 minutes, plus 3-5 Shorts cut from each video.
 - Upload days and time: [e.g. one long video every Saturday, Shorts Mon/Wed/Fri]

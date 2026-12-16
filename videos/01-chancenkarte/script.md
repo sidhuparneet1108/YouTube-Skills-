@@ -1,116 +1,114 @@
-# Video 1: Germany Chancenkarte (Opportunity Card), complete guide
+# Video 1: Germany Opportunity Card (Chancenkarte), complete guide
 
-Length: about 6-7 minutes (854 spoken words, plus pauses for screen recordings). Hinglish voiceover, faceless.
+Length: about 6 minutes (timed in the video at about 145 words a minute). English voiceover, faceless.
 Lines in [brackets] are what's on screen, not spoken.
 
 ## FACT CHECK BEFORE RECORDING
 
-Every [CHECK] below must be confirmed on the official pages on the day you record:
+Confirm every [CHECK] and the points table on the official pages on the day you record:
 - https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search
 - https://india.diplo.de (Opportunity Card checklist for India)
-Rules and amounts change. If a number has changed, change it in the script and the description.
+Rules and amounts change. If something has changed, update the script, the video and the description.
 
 ## Three openings (pick one)
 
-A. Result first (recommended)
-[On screen: German street B-roll, text "Bina job offer ke Germany?"]
-Bina job offer ke Germany aana. Ek saal tak wahan rehkar job dhoondhna. Aur saath mein part-time kaam karke kharcha nikalna. Yeh sab possible hai ek card se: Chancenkarte, yaani Germany ka Opportunity Card. Is video mein poora process milega, points se lekar application tak.
+A. Result first (used below)
+[German street B-roll. Text: "Germany without a job offer?"]
+Move to Germany without a job offer. Spend up to a year there looking for work. And work part-time while you search to cover your costs. All of that is possible with one card: the Chancenkarte, Germany's Opportunity Card.
 
 B. Problem first
-[On screen: job portal with "Wohnsitz in Deutschland erforderlich" highlighted]
-Germany mein job ke liye apply karo, toh company bolti hai: pehle Germany aao. Aur Germany ka visa maango, toh woh bolte hain: pehle job dikhao. Is chakkar se bahar nikalne ka ek rasta hai, aur uska naam hai Chancenkarte.
+[Job ad with "Residence in Germany required" highlighted]
+Apply for a job in Germany, and the company says: come to Germany first. Apply for a visa, and they say: show us a job first. There's a way out of that loop, and it's called the Chancenkarte.
 
 C. Moment first
-[On screen: the points table, zoomed in]
-Yeh table decide karta hai ki aapko Germany ka Opportunity Card milega ya nahi. Chhe points chahiye. Aur zyaadatar log do-teen points sirf isliye kho dete hain kyunki unhe pata hi nahi tha ki yeh points milte hain.
+[The points table, zoomed in]
+This table decides whether you get Germany's Opportunity Card. You need six points. And most people lose two or three of them simply because they didn't know those points existed.
 
-## Script (with opening A)
+## Script
 
 ### 0:00 Opening
-[German street B-roll. Text: "Bina job offer ke Germany?"]
-Bina job offer ke Germany aana. Ek saal tak wahan rehkar job dhoondhna. Aur saath mein part-time kaam karke kharcha nikalna. Yeh sab possible hai ek card se: Chancenkarte, yaani Germany ka Opportunity Card.
+[German street B-roll. Text: "Germany without a job offer?"]
+Move to Germany without a job offer. Spend up to a year there looking for work. And work part-time while you search to cover your costs. All of that is possible with one card: the Chancenkarte, Germany's Opportunity Card.
 
-### 0:14 What you get from this video
-[Text list appears line by line]
-Is video mein milega: Chancenkarte kya hai, kaun apply kar sakta hai, points kaise count hote hain, kitne paise dikhane padte hain, aur apply kaise karna hai. End mein woh galtiyan bhi, jinki wajah se applications atak jaati hain.
-Ek baat pehle hi: yeh general information hai. Rules badalte rehte hain, isliye official links description mein hain. Apply karne se pehle wahan zaroor check karein.
+### 0:16 What this video covers
+[List appears line by line]
+In this video: what the Chancenkarte is, who can apply, how the points work, how much money you need to show, and how to apply. At the end, the mistakes that slow applications down.
+One thing first: this is general information. The rules change, so the official links are in the description. Check them before you apply.
 
-### 0:40 What is the Chancenkarte?
+### 0:41 What is the Chancenkarte?
 [Screen recording: make-it-in-germany.com Opportunity Card page]
-Chancenkarte Germany ka ek job-search visa hai. Iske saath aap Germany ja sakte ho bina job offer ke, aur wahan rehkar job dhoondh sakte ho. Yeh card zyaada se zyaada ek saal ke liye milta hai.
-[Text: "Max. 1 saal"]
-Aur iski sabse achhi baat: is dauraan aap hafte mein 20 ghante tak part-time kaam kar sakte ho.
-[Text: "Part-time: 20 ghante / hafta"]
-Saath hi, kisi company mein trial work bhi kar sakte ho, ek employer ke saath maximum do hafte. Shart yeh hai ki trial aapki qualification wali job ya Ausbildung ki taraf hona chahiye.
-[Text: "Trial work: max. 2 hafte per employer"]
+The Chancenkarte is a job-search visa. It lets you go to Germany without a job offer and look for work while you're there. It's issued for up to one year.
+[Text: "Up to 1 year"]
+And the best part: during that time you can work part-time, up to 20 hours a week.
+[Text: "Part-time: 20 hours a week"]
+You can also do trial work at a company, for up to two weeks per employer. The trial has to be aimed at a job that matches your qualification, or at an apprenticeship.
+[Text: "Trial work: up to 2 weeks per employer"]
 
-### 1:15 Who can apply: the two routes
-[Graphic: two arrows, "Route 1" and "Route 2"]
-Chancenkarte ke do raaste hain.
-Route 1: agar aapki degree ya vocational qualification Germany mein poori tarah recognized hai, toh aap seedha skilled worker maane jaate ho. Points ki zaroorat nahi.
-[Text: "Route 1: full recognition = no points"]
-Route 2: zyaadatar Indians isi raaste se aate hain. Iske liye teen cheezein chahiye.
-[Text list]
-Pehli: aapke paas university degree ho, ya kam se kam do saal ki vocational training, jo India mein government se recognized ho.
-Doosri: language. Ya toh German A1, ya English B2.
-Teesri: points table mein kam se kam chhe points.
+### 1:15 Who can apply: two routes
+[Graphic: "Route 1" and "Route 2"]
+There are two routes to the Chancenkarte.
+Route 1: if your degree or vocational qualification is fully recognized in Germany, you count as a skilled worker. No points needed.
+Route 2 is the one most people take. You need three things.
+First: a university degree, or at least two years of vocational training, recognized by the government in the country where you earned it.
+Second: language. Either German at A1, or English at B2.
+Third: at least six points on the points table.
 
-### 1:49 The points table
-[Screen: points table, highlight each row as it's said]
-Ab sabse important hissa: points. Ek-ek karke dekhte hain.
-Agar aapki qualification Germany mein partially recognized hai: chaar points. Yeh sabse bada point hai.
-Work experience: pichhle saat saalon mein paanch saal ka experience ho, toh teen points. Pichhle paanch saalon mein do saal ka, toh do points.
-German language: A2 par ek point, B1 par do, B2 ya usse upar teen points.
-English C1 ya usse upar: ek point.
-Age: 35 se kam ho, toh do points. 35 se 40 ke beech, ek point.
-Pehle Germany mein kam se kam chhe mahine legally reh chuke ho, pichhle paanch saalon mein, aur woh tourist trip nahi thi: ek point.
-Aapka profession Germany ki shortage list mein hai: ek point.
-Aur agar aapka partner bhi Chancenkarte ki shartein poori karta hai aur aap saath apply karte ho: ek point.
-[Text: "Minimum: 6 points" CHECK all rows on make-it-in-germany.com]
+### 1:52 The points table
+[Points table, each row highlighted as it's said]
+Now the most important part: the points. Let's go row by row.
+If your qualification is partially recognized in Germany: four points. That's the biggest one.
+Work experience: five years in the last seven gets you three points. Two years in the last five gets you two.
+German: A2 is one point, B1 is two, B2 or higher is three.
+English at C1 or higher: one point.
+Age: under 35 is two points. Between 35 and 40, one point.
+If you've lived in Germany legally for at least six months in the last five years, not as a tourist: one point.
+If your profession is on Germany's shortage list: one point.
+And if your partner also qualifies for the card and you apply together: one point.
+[Text: "Minimum: 6 points" CHECK every row on make-it-in-germany.com]
 
-### 2:44 Example: let's count
-[Screen: simple calculator graphic]
-Ek example lete hain. Maan lijiye: B.Tech, 29 saal umar, teen saal ka IT experience, aur German B1.
-Age 35 se kam: do points. Teen saal experience, pichhle paanch saalon mein: do points. German B1: do points. Total chhe. Card ke liye eligible.
-Ab wahi insaan agar German sirf A1 tak seekhe, toh chaar points. Nahi chalega. Isliye German seekhna sirf language nahi, seedhe points hain.
+### 2:46 Example: let's count
+[Points calculator graphic]
+Let's take an example. A software engineer with a bachelor's degree, 29 years old, three years of IT experience, and German at B1.
+Under 35: two points. Three years of experience in the last five: two points. German B1: two points. That's six. Eligible.
+Now take the same person with only A1 German. That's four points. Not enough. So learning German isn't just about the language. It's points.
 [Text: "German B1 = +2 points"]
 
-### 3:11 Money: proof of funds
-[Screen: blocked account explanation graphic]
-Ab paise. Aapko dikhana padta hai ki Germany mein ek saal ka kharcha aap khud utha sakte ho.
-Iska sabse common tareeka hai blocked account, German mein Sperrkonto. Aap ek saath poore saal ka paisa is account mein daalte ho, aur Germany mein har mahine ek fixed amount nikaal sakte ho.
-[Text: "Har mahine: [CHECK current amount] euro"]
-Har mahine ka amount har saal badal sakta hai, isliye current amount official site par check karein. Link description mein hai.
-Blocked account ke alawa do aur options hain: koi Germany mein aapke liye Verpflichtungserklärung de, yaani formal sponsor letter. Ya aap pehle se tay part-time job ka contract dikhayein.
+### 3:21 Proof of funds
+[Blocked account graphic]
+Next, money. You have to show that you can cover a year of living costs in Germany on your own.
+The most common way is a blocked account, in German a Sperrkonto. You deposit the full year's amount up front, and in Germany you can withdraw a fixed amount each month.
+[Text: "Monthly amount: check make-it-in-germany.com"]
+That monthly amount can change every year, so check the current figure on the official site. The link is in the description.
+Besides a blocked account, there are two other options: someone in Germany signs a Verpflichtungserklärung, a formal sponsorship letter, for you. Or you show a contract for a part-time job you've already lined up.
 
-### 3:51 Documents
-[Screen: checklist PDF from india.diplo.de, scrolling]
-German embassy ki official checklist mein documents ki poori list hai. Main cheezein yeh hain:
-Passport. Degree aur marksheets. Agar partial recognition ke points le rahe ho, toh recognition ka document. Language certificate. Experience letters. Proof of funds. CV. Aur health insurance.
+### 4:07 Documents
+[Screen: the embassy checklist PDF, scrolling]
+The German embassy's official checklist has the full list of documents. The main ones are:
+Your passport. Your degree and transcripts. If you're claiming points for partial recognition, the recognition document. Your language certificate. Experience letters. Proof of funds. Your CV. And health insurance.
 [Text: "Full checklist: link in description"]
-Har document ki exact requirement checklist mein likhi hai. Usi order mein file banayein, appointment par kaam aasaan ho jaata hai.
+The checklist says exactly what each document needs. Put your file together in the same order, and your appointment goes a lot more smoothly.
 
-### 4:16 How to apply
-[Screen recording: official German embassy India website, Opportunity Card section]
-Application India mein German embassy ya consulate ke through hoti hai, jo aapke area ke liye responsible ho. Website par Opportunity Card ka section kholiye, wahan online application ka process aur appointment ki jaankari milegi.
-[Text: "Visa fee: [CHECK] euro"]
-Fee aur waiting time bhi wahi check karein. Appointment ke liye kabhi-kabhi kaafi intezaar karna padta hai, isliye documents pehle se ready rakhein.
+### 4:41 How to apply
+[Screen recording: German embassy India website, Opportunity Card section]
+You apply through the German embassy or consulate responsible for where you live. Open the Opportunity Card section of their website. It explains the online application and how to book an appointment.
+[Text: "Fee and waiting times: check the embassy website"]
+Check the fee and the waiting times there too. Appointments can take a while, so get your documents ready early.
 
-### 4:40 Mistakes that slow applications down
-[Text: numbered list]
-Ab woh galtiyan jo log sabse zyaada karte hain.
-Ek: points ka hisaab bina proof ke lagana. Har point ke liye document chahiye. Experience ka point hai, toh experience letter chahiye.
-Do: degree ko recognized maan lena bina check kiye. Anabin database par apni university aur degree zaroor check karein.
+### 5:03 Mistakes that slow applications down
+[Numbered list]
+Now the mistakes people make most often.
+One: counting points without proof. Every point needs a document. If you claim experience points, you need experience letters.
+Two: assuming your degree is recognized without checking. Look up your university and degree in the anabin database.
 [Screen: anabin website]
-Teen: sirf minimum paise rakhna. Germany mein pehle mahine kharcha zyaada hota hai: deposit, furniture, registration.
-Chaar: agents par andha bharosa. Official checklist free hai. Koi guarantee de, toh samajh lijiye kuch gadbad hai.
-[Text: "Visa ki guarantee koi nahi de sakta"]
+Three: bringing only the minimum amount of money. Your first month in Germany is expensive: deposit, furniture, registration.
+Four: trusting agents blindly. The official checklist is free. If anyone guarantees you a visa, something is wrong.
+[Text: "Nobody can guarantee you a visa"]
 
-### 5:13 Payoff
+### 5:37 Summary
 [B-roll: train arriving at a German station]
-Toh short mein: ek saal, bina job offer ke, Germany mein rehkar job dhoondhna, saath mein 20 ghante tak part-time kaam. Chhe points, language, aur proof of funds. Aaj ka next step: points table kholiye aur apne points ginein.
-[Text: "Step 1: apne points ginein"]
+So, in short: up to a year in Germany without a job offer, looking for work, with up to 20 hours a week of part-time work. You need six points, the language requirement, and proof of funds. Your next step today: open the points table and count your points.
+[Text: "Step 1: count your points"]
 
-### 5:29 One ask
-Aapke kitne points ban rahe hain? Comment mein likhiye, aur koi sawaal ho toh woh bhi. Agle video mein blocked account step by step dekhenge, kaunsa provider aur kaise kholna hai.
+### 5:58 One ask
+How many points do you have? Tell me in the comments, along with any questions. In the next video: the blocked account, step by step. Which provider, and how to open one.
 [End screen: next video + subscribe]

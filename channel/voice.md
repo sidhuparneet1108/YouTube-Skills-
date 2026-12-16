@@ -6,11 +6,11 @@ paragraphs written the way you speak, and this gets rewritten from them.
 ## How I talk
 
 - Sentence length: short, spoken, one idea per sentence
-- Language: Hinglish in Roman script. English for official terms (visa, blocked account, points), German terms said once and explained.
-- How I address the viewer: "aap"
-- Gender-neutral first person ("chaliye dekhte hain", "is video mein milega") until voice samples show how I speak.
+- Language: English only. German terms are said once and explained.
+- How I address the viewer: "you"
+- Plain, friendly, direct. "Let's go row by row", "Your next step today".
 - Jokes: light, rare
-- Words I never use: "dosto" spam, "guys" every line, "is video ko end tak dekhna"
+- Words I never use: "guys" every line, "in today's video", "make sure to watch till the end"
 
 ## How I close
 
