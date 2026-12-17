@@ -21,13 +21,14 @@ WPS = 2.4            # spoken words per second (about 144 a minute)
 MIN_CHUNK = 1.8      # seconds a caption stays at least
 SECTION_PAUSE = 0.6  # extra seconds at the end of each section
 
-BG = (14, 22, 40)
-PANEL = (24, 36, 62)
-WHITE = (245, 247, 250)
-MUTED = (150, 163, 184)
-GOLD = (255, 204, 0)
-RED = (221, 0, 0)
-GREEN = (52, 199, 120)
+# "Anyway, Moin!" palette: deep sea teal, cream, pretzel gold, tomato red
+BG = (4, 58, 56)
+PANEL = (12, 78, 74)
+WHITE = (246, 236, 214)
+MUTED = (150, 190, 180)
+GOLD = (244, 184, 72)
+RED = (238, 88, 60)
+GREEN = (120, 216, 164)
 
 FONT_DIR = '/usr/share/fonts/opentype/inter/'
 
@@ -409,6 +410,7 @@ GERMAN = {
     'Sperrkonto': 'ʃpˈɛɹkˌɔntoː',
     'Verpflichtungserklärung': 'fɛɹpflˈɪçtʊŋsɛɹklˌɛːɹʊŋ',
     'anabin': 'ˈɑːnɑbiːn',
+    'Moin': 'mˈɔɪn',
 }
 
 

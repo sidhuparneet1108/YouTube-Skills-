@@ -19,15 +19,44 @@ import subprocess
 from multiprocessing import Pool
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import make_video as mv
 from make_video import BG, GOLD, GREEN, H, MUTED, PANEL, POINTS, RED, SECTIONS, W, WHITE, chunks, font, wrap
 
 FPS = 30
 SR = 24000
-DIM = (60, 72, 96)
-HILITE = (34, 50, 86)
+DIM = (74, 128, 120)
+HILITE = (20, 100, 94)
+HERE = os.path.dirname(os.path.abspath(__file__))
+SIGN_OFF = 'Anyway, Moin!'
+
+
+def serif(size, italic=False):
+    name = 'DMSerifDisplay-Italic.ttf' if italic else 'DMSerifDisplay-Regular.ttf'
+    return ImageFont.truetype(os.path.join(HERE, 'fonts', name), size)
+
+
+_SEAL = {}
+
+
+def seal(height):
+    """The channel mascot (cut out of the logo), scaled to a height in pixels."""
+    if height not in _SEAL:
+        im = Image.open(os.path.join(HERE, 'seal.png'))
+        _SEAL[height] = im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
+    return _SEAL[height]
+
+
+def brand_title(d, x, y, size, anchor='l'):
+    """'Anyway, Moin!' with Moin! in red italics. anchor 'l' = left edge at x, 'm' = centred on x."""
+    f1, f2 = serif(size), serif(size, italic=True)
+    w1 = d.textlength('Anyway, ', font=f1)
+    w = w1 + d.textlength('Moin!', font=f2)
+    x0 = x - w / 2 if anchor == 'm' else x
+    d.text((x0, y), 'Anyway, ', font=f1, fill=WHITE)
+    d.text((x0 + w1, y), 'Moin!', font=f2, fill=RED)
+    return w
 CHECKED = 'checked Dec 2026'
 SECTION_LEAD = 0.5      # seconds of motion before the voice starts in a new section
 STEP_GAP = 0.35
@@ -103,19 +132,21 @@ def v_big(scene, lines, prev, a, ts):
     y = 300 if len(lines) > 1 else 360
     d0 = ImageDraw.Draw(scene)
     for i, s in enumerate(lines):
-        f = font(sizes[min(i, 2)])
+        f = serif(sizes[0] + 10) if i == 0 else font(sizes[min(i, 2)])
         ai = ease((ts - 0.14 * i) / 0.5)
         tw = d0.textlength(s, font=f)
 
         def draw(d, ox, oy, s=s, f=f, y=y, i=i, tw=tw):
             d.text(((W - tw) / 2 + ox, y + oy), s, font=f, fill=GOLD if i == 0 else WHITE)
         group(scene, ai, 0, (1 - ai) * 50, draw)
+        bottom = y + d0.textbbox((0, 0), s, font=f)[3]
         if i == 0:
             bar = ease((ts - 0.3) / 0.5) * tw * 0.5
             if bar > 2:
-                d0.rounded_rectangle([W / 2 - bar / 2, y + sizes[0] + 14, W / 2 + bar / 2, y + sizes[0] + 22],
-                                     4, fill=RED)
-        y += sizes[min(i, 2)] + 40
+                d0.rounded_rectangle([W / 2 - bar / 2, bottom + 22, W / 2 + bar / 2, bottom + 30], 4, fill=RED)
+            y = bottom + 70
+        else:
+            y += sizes[min(i, 2)] + 40
 
 
 def v_list(scene, state, prev, a, ts):
@@ -382,9 +413,14 @@ def v_summary(scene, k, prev, a, ts):
 
 def v_end(scene, state, prev, a, ts):
     d = ImageDraw.Draw(scene)
-    s = 'Thanks for watching'
-    f = font(72)
-    d.text(((W - d.textlength(s, font=f)) / 2, 140), s, font=f, fill=GOLD)
+    # the seal hops in and the sign-off pops up beside it
+    hop = ease(ts / 0.6)
+    bounce = abs(math.sin(min(ts, 1.3) * math.pi * 2.3)) * 26 * max(0, 1 - ts / 1.3)
+    sl = seal(190)
+    scene.alpha_composite(sl, (int(560 - (1 - hop) * 500), int(60 + (1 - hop) * 40 - bounce)))
+    p = ease((ts - 0.35) / 0.5)
+    if p > 0.01:
+        group(scene, p, 0, (1 - p) * 30, lambda dd, ox, oy: brand_title(dd, 790 + ox, 110 + oy, 104))
     # Areas for YouTube end-screen elements (add them in Studio: video left, subscribe right).
     d.rounded_rectangle([180, 300, 1060, 795], 26, outline=MUTED, width=3)
     d.text((220, 320), 'Watch next', font=font(40), fill=WHITE)
@@ -448,9 +484,17 @@ def build(voice, cache):
             prev = state
             t += dur
     sections.append((t, 'End'))
+    bye = tts(voice, SIGN_OFF, cache)
+    bye_at = 0.6
+    blen = len(bye) / SR
     steps.append({'si': len(SECTIONS), 'name': 'Thanks for watching', 'kind': 'end', 'state': None, 'prev': None,
-                  'k': 0, 'start': t, 'end': t + END_CARD, 'sec_start': t, 'pieces': []})
-    track.append(np.zeros(int(round(END_CARD * SR)), np.float32))
+                  'k': 0, 'start': t, 'end': t + END_CARD, 'sec_start': t,
+                  'pieces': [{'text': SIGN_OFF, 'start': t + bye_at, 'vstart': t + bye_at, 'vdur': blen,
+                              'end': t + bye_at + blen, 'hidden': True}]})
+    end = np.zeros(int(round(END_CARD * SR)), np.float32)
+    i0 = int(bye_at * SR)
+    end[i0:i0 + len(bye)] = bye[:len(end) - i0]
+    track.append(end)
     t += END_CARD
     return steps, sections, np.concatenate(track), t
 
@@ -524,10 +568,13 @@ STATE = {}
 def init_worker(steps, sections, total):
     bg = Image.new('RGB', (W + 400, H + 300), BG)
     d = ImageDraw.Draw(bg)
-    for (cx, cy, r, c) in [(400, 300, 420, (28, 46, 96)), (1900, 900, 480, (52, 24, 36)),
-                           (1500, 200, 300, (48, 42, 16)), (700, 1150, 380, (22, 42, 80))]:
+    for (cx, cy, r, c) in [(400, 300, 420, (10, 80, 76)), (1900, 900, 480, (40, 62, 50)),
+                           (1500, 200, 300, (30, 74, 66)), (700, 1150, 380, (2, 46, 50))]:
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=c)
-    STATE['bg'] = bg.filter(ImageFilter.GaussianBlur(160))
+    bg = bg.filter(ImageFilter.GaussianBlur(160))
+    grain = np.random.default_rng(7).normal(0, 5, (bg.height, bg.width, 1))
+    bg = Image.fromarray(np.clip(np.asarray(bg, np.float32) + grain, 0, 255).astype(np.uint8))
+    STATE['bg'] = bg
     STATE['steps'], STATE['sections'], STATE['total'] = steps, sections, total
     STATE['starts'] = [s['start'] for s in steps]
     STATE['cache'] = {}
@@ -550,7 +597,7 @@ def caption(frame, piece, t):
                 x += d.textlength(w + ' ', font=f)
         STATE['caps'][key] = (top, words)
     top, words = STATE['caps'][key]
-    d.rounded_rectangle([140, top, W - 140, H - 50], 22, fill=(0, 0, 0))
+    d.rounded_rectangle([140, top, W - 140, H - 50], 22, fill=(2, 34, 34))
     total_chars = sum(len(w) + 1 for w, _, _ in words)
     frac = (t - piece['vstart']) / max(piece['vdur'], 0.01)
     spoken = frac * total_chars
@@ -562,7 +609,7 @@ def caption(frame, piece, t):
         elif acc - (len(w) + 1) <= spoken:
             col = GOLD
         else:
-            col = (165, 175, 192)
+            col = (150, 180, 172)
         d.text((x, y), w, font=f, fill=col)
 
 
@@ -578,17 +625,19 @@ def render(t):
     oy = 150 + 110 * math.cos(t / 11.0)
     frame = STATE['bg'].crop((int(ox), int(oy), int(ox) + W, int(oy) + H)).convert('RGBA')
     d = ImageDraw.Draw(frame)
-    for j, c in enumerate([(0, 0, 0), RED, GOLD]):
-        d.rectangle([0, j * 6, W, j * 6 + 6], fill=c)
-    # section header
+    # brand mark (top left) and section header; the end card has its own big sign-off instead
     name = st['name']
+    hdr = 0 if st['kind'] == 'end' else a_sec
+    if hdr:
+        frame.alpha_composite(seal(84), (70, 34))
 
     def header(dd, ox_, oy_):
-        dd.text((80 + ox_, 50), 'CHANCENKARTE GUIDE', font=font(26), fill=GOLD)
-        dd.text((80 + ox_, 84), name, font=font(40), fill=WHITE)
-    group(frame, a_sec, -(1 - a_sec) * 60, 0, header)
-    tw = d.textlength(name, font=font(40))
-    d.rounded_rectangle([80, 138, 80 + tw * a_sec, 144], 3, fill=RED)
+        brand_title(dd, 160 + ox_, 34, 30)
+        dd.text((160 + ox_, 70), name, font=serif(48), fill=WHITE)
+    group(frame, hdr, -(1 - hdr) * 60, 0, header)
+    tw = d.textlength(name, font=serif(48))
+    if hdr > 0.01:
+        d.rounded_rectangle([160, 136, 160 + tw * hdr, 142], 3, fill=RED)
     if st['kind'] != 'end':
         pos = f'{st["si"] + 1} / {len(SECTIONS)}'
         d.text((W - 80 - d.textlength(pos, font=font(28)), 56), pos, font=font(28), fill=MUTED)
@@ -613,12 +662,12 @@ def render(t):
     frame.alpha_composite(vis)
     # caption
     for p in st['pieces']:
-        if p['start'] <= t < p['end']:
+        if p['start'] <= t < p['end'] and not p.get('hidden'):
             caption(frame, p, t)
             break
     # progress bar with section ticks
     total = STATE['total']
-    d.rectangle([0, H - 8, W, H], fill=(36, 46, 70))
+    d.rectangle([0, H - 8, W, H], fill=(2, 40, 40))
     d.rectangle([0, H - 8, int(W * t / total), H], fill=GOLD)
     for s0, _ in STATE['sections'][1:-1]:
         x = int(W * s0 / total)
@@ -629,7 +678,7 @@ def render(t):
 def render_range(job):
     f0, f1, path = job
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
+                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-tune', 'grain',
                           '-pix_fmt', 'yuv420p', path], stdin=subprocess.PIPE)
     for fr in range(f0, f1):
         p.stdin.write(render(fr / FPS).tobytes())

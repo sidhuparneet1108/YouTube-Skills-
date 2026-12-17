@@ -6,7 +6,7 @@
 | `titles.txt` | Ten checked titles (ranking below) |
 | `description.txt` | Description, chapters and hashtags, ready to paste (re-time the chapters after editing) |
 | `tags.txt` | Tags, ready to paste |
-| `chancenkarte.mp4` / `.srt` | The finished animated video (5:45, AI voiceover, music) and its captions |
+| `chancenkarte.mp4` / `.srt` | The finished animated video (5:45, AI voiceover, music) in the "Anyway, Moin!" style, and its captions |
 | `pinned-comment.txt` | Comment to post and pin right after publishing |
 | `facts.md` | Every claim in the video with its official source |
 | `CREDITS.md` | Where every element comes from, and its license: your proof if a claim ever appears |

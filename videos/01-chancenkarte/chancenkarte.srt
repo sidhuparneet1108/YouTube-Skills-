@@ -425,3 +425,7 @@ In the next video: the blocked account, step by step.
 107
 00:05:31,645 --> 00:05:34,117
 Which provider, and how to open one.
+
+108
+00:05:35,517 --> 00:05:36,797
+Anyway, Moin!
