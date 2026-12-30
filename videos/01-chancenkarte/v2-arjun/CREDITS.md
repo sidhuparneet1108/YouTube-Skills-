@@ -16,3 +16,12 @@ Nothing comes from another channel, a stock site or a music library, so Content 
 The voice is real, and the illustrations are clearly stylised drawings, not realistic people or events.
 YouTube's "altered or synthetic content" label is for realistic content, so it isn't required here.
 The description still says "Illustrations made with AI image tools", which is honest and safe.
+
+## Emma version (`--narrator emma`)
+| Element | Source | Rights |
+|---|---|---|
+| Narration | Kokoro TTS voice "bf_emma" (Apache 2.0 model), run locally | Free for commercial use |
+| Timing | `timing-emma.json`, Emma's words aligned with speech-to-text | Yours |
+
+Because the voice is AI, the end card and description say "Narration: AI voice".
+In YouTube Studio, under "Altered content", answer **Yes** to be safe: a realistic-sounding synthetic voice counts.

@@ -29,13 +29,14 @@ DARK = (2, 34, 34)
 CARD = (10, 70, 66)
 CREAM_DIM = (150, 180, 172)
 END_HOLD = 12.0
+NARR_NOTE = ''
 
 # ---------------------------------------------------------------- words and timing
 
 # Fixes for the speech-to-text output, by word index: spelling of names and German
 # words, and a few mishearings. None = drop the word (its time joins the word before).
 CORR = {
-    49: 'Meet', 50: 'Arjun.', 66: "He's", 73: 'He', 89: 'His', 95: 'His', 104: 'yet.', 105: 'Oh,',
+    10: 'Surprisingly…', 49: 'Meet', 50: 'Arjun.', 66: "He's", 73: 'He', 89: 'His', 95: 'His', 104: 'yet.', 105: 'Oh,',
     112: None, 120: 'Arjun', 123: 'Chancenkarte,', 124: None, 126: 'Opportunity', 127: 'Card.',
     217: 'one:', 228: 'Then', 241: 'Oh', 242: 'well,', 252: 'two,', 264: 'One:', 286: 'Check.', 287: 'Two:',
     290: 'A1', 294: 'B2.', 296: 'A1', 298: 'Check.', 299: 'Hmm.', 300: 'Three:', 310: 'interesting.',
@@ -45,19 +46,23 @@ CORR = {
     666: 'and', 671: 'experience', 703: 'Card', 718: 'Appointments', 729: 'early.', 730: 'And', 738: 'an',
     762: "authority's,", 781: 'anabin', 798: 'and', 808: None, 900: 'Anyway…', 901: 'Moin!', 902: None,
 }
+# Extra fixes when the narrator is Emma: where her lines differ from the original recording.
+EMMA = {175: None, 362: 'has', 394: 'English.', 395: None, 488: 'row again.', 532: 'for a', 641: "you've",
+        642: None, 682: None, 701: 'has an', 874: "you're", 875: None, 884: "you're", 885: None}
 MERGE_NEXT = {163, 638, 842}   # "part" + "-time"
 
 
-def load_words(path):
+def load_words(path, extra=None):
+    corr = {**CORR, **(extra or {})}
     raw = json.load(open(path))
     words = []
     for i, (s, e, w) in enumerate(raw):
         w = w.strip()
-        if i in CORR:
-            if CORR[i] is None:
+        if i in corr:
+            if corr[i] is None:
                 words[-1][2] = e
                 continue
-            w = CORR[i]
+            w = corr[i]
         if words and (i - 1) in MERGE_NEXT:
             words[-1][1] += w
             words[-1][2] = e
@@ -584,7 +589,7 @@ def end_card(f, t, t0):
     d.ellipse([1300, 380, 1640, 720], outline=MUTED, width=3)
     d.text((1470, 760), 'Subscribe', font=font(40), fill=WHITE, anchor='mt')
     for k, ln in enumerate(['Arjun is an example. General information, not legal advice. Sources in the description.',
-                            'Not affiliated with the German government or any embassy.']):
+                            'Not affiliated with the German government or any embassy.' + NARR_NOTE]):
         d.text((W / 2, 900 + k * 44), ln, font=font(30, 'Medium'), fill=MUTED, anchor='mt')
 
 
@@ -753,10 +758,15 @@ def main():
     ap.add_argument('--voice', required=True)
     ap.add_argument('--workers', type=int, default=os.cpu_count() or 2)
     ap.add_argument('--preview', type=float)
+    ap.add_argument('--narrator', choices=['owner', 'emma'], default='owner',
+                    help='emma: use timing-emma.json and the Emma caption fixes')
     ap.add_argument('--frames', help='comma-separated times: save stills only')
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
-    raw, words = load_words(os.path.join(HERE, 'timing.json'))
+    emma = args.narrator == 'emma'
+    global NARR_NOTE
+    NARR_NOTE = ' Narration: AI voice.' if emma else ''
+    raw, words = load_words(os.path.join(HERE, 'timing-emma.json' if emma else 'timing.json'), EMMA if emma else None)
     caps = chunks(words)
     import soundfile as sf
     voice, vsr = sf.read(args.voice)
