@@ -13,3 +13,6 @@ Mascot: a cream seal balancing a Brezel (seals live on the North Sea coast, home
 | original-*.png | Your original artwork, keep safe | — |
 
 Colours: dark teal #0B3F3C · cream #F3E6CC · tomato red #E8452C · pretzel brown #C8742A
+
+## Voice
+The channel voice is the owner's own, processed with `voice-chain.sh` (the "PRO" studio chain). Use the same chain on every video so the narrator always sounds the same.
